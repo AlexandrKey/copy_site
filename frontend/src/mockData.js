@@ -174,17 +174,17 @@ export const mockData = {
 
   // Case studies (carousel images)
   caseStudies: [
-    "/api/placeholder/300/400",
-    "/api/placeholder/300/400", 
-    "/api/placeholder/300/400",
-    "/api/placeholder/300/400"
+    "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxkYXNoYm9hcmR8ZW58MHx8fHwxNzU2MDE5ODI3fDA&ixlib=rb-4.1.0&q=85",
+    "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxkYXNoYm9hcmR8ZW58MHx8fHwxNzU2MDE5ODI3fDA&ixlib=rb-4.1.0&q=85", 
+    "https://images.unsplash.com/photo-1603145733146-ae562a55031e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwyfHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NTYxMTE1Mjh8MA&ixlib=rb-4.1.0&q=85",
+    "https://images.unsplash.com/photo-1755541516450-644adb257ad0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MXwxfHNlYXJjaHwxfHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NTYxMTE1Mjh8MA&ixlib=rb-4.1.0&q=85"
   ],
 
   // Testimonials (carousel images)
   testimonials: [
-    "/api/placeholder/300/400",
-    "/api/placeholder/300/400",
-    "/api/placeholder/300/400", 
-    "/api/placeholder/300/400"
+    "https://images.unsplash.com/photo-1755541516450-644adb257ad0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MXwxfHNlYXJjaHwxfHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NTYxMTE1Mjh8MA&ixlib=rb-4.1.0&q=85",
+    "https://images.unsplash.com/photo-1603145733146-ae562a55031e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwyfHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NTYxMTE1Mjh8MA&ixlib=rb-4.1.0&q=85",
+    "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxkYXNoYm9hcmR8ZW58MHx8fHwxNzU2MDE5ODI3fDA&ixlib=rb-4.1.0&q=85", 
+    "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxkYXNoYm9hcmR8ZW58MHx8fHwxNzU2MDE5ODI3fDA&ixlib=rb-4.1.0&q=85"
   ]
 };
