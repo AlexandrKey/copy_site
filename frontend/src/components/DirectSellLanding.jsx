@@ -304,6 +304,284 @@ const DirectSellLanding = () => {
           </div>
         </div>
       </section>
+
+      {/* What You Get Section */}
+      <WhatYouGetSection />
+
+      {/* Program Section */}
+      <ProgramSection />
+
+      {/* Bonuses Section */}
+      <BonusesSection />
+
+      {/* Comparison Section */}
+      <ComparisonSection />
+
+      {/* Success Stories Section */}
+      <SuccessStoriesSection />
+
+      {/* How It Works Section */}
+      <section className="py-12 bg-gray-900">
+        <div className="container mx-auto px-4">
+          <h2 className="text-xl md:text-2xl font-bold text-center mb-8">
+            ЗА РАХУНОК ЧОГО ЦЯ СХЕМА ПРАЦЮЄ?
+          </h2>
+          
+          <p className="text-center text-gray-300 mb-8">
+            Продаж курсів В ЛОБ - це працює краще ніж більшість стратегій на ринку інфобізнесу
+          </p>
+
+          <div className="space-y-6">
+            {[
+              {
+                number: "1",
+                title: "Ми даємо всі потрібні інструменти",
+                description: "Методологію, для того, щоб ви успішно створили та запустили свій курс, якщо це ваш перший курс."
+              },
+              {
+                number: "2", 
+                title: "Ця схема працює в першу чергу на емоційній покупці",
+                description: "Людині дуже легко зробити покупку та познайомитись з вами. Таким чином ви швидше виведете людину з стану просто підписника чи глядача - в клієнта і викличете в нього довіру."
+              },
+              {
+                number: "3",
+                title: "Навіть на дешевих курсах за 9-19€ ми робимо десятки тисяч доларів прибутку",
+                description: "Без урахування допродажів більш дорогих навчальних програм."
+              },
+              {
+                number: "4",
+                title: "Ця схема максимально проста",
+                description: "Тому що наша модель одразу шукає тих, хто платить (Вся фішка в тому, що фейсбук знаходить клієнтів, які платять, а не підписників)"
+              },
+              {
+                number: "5",
+                title: "Перевірена стратегія, котра працює не тільки в мене та моїх проєктів",
+                description: "95% курсів до 800 грн - це курси моїх студентів або мої власні"
+              }
+            ].map((item, index) => (
+              <Card key={index} className="bg-black/50 border-gray-700">
+                <CardContent className="p-6">
+                  <div className="flex items-start gap-4">
+                    <div className="w-10 h-10 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0">
+                      {item.number}
+                    </div>
+                    <div>
+                      <h3 className="font-semibold text-white mb-3">
+                        {item.title}
+                      </h3>
+                      <p className="text-gray-300 text-sm">
+                        {item.description}
+                      </p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials Section */}
+      <TestimonialsSection 
+        currentIndex={currentTestimonialIndex}
+        setCurrentIndex={setCurrentTestimonialIndex}
+        testimonials={mockData.testimonials}
+      />
+
+      {/* Strategy Example Section */}
+      <section className="py-12 bg-black">
+        <div className="container mx-auto px-4">
+          <h2 className="text-xl md:text-2xl font-bold text-center mb-8">
+            ЯК ПРАЦЮЄ СТРАТЕГІЯ В ЛОБ 2.0
+          </h2>
+          
+          <h3 className="text-lg font-semibold text-center mb-8 text-gray-300">
+            Покажу на прикладі курсу "Прихована сексуальність"
+          </h3>
+
+          <div className="space-y-6 max-w-3xl mx-auto">
+            <Card className="bg-gray-900/50 border-gray-700">
+              <CardContent className="p-6">
+                <div className="flex items-start gap-4">
+                  <div className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
+                    1
+                  </div>
+                  <div>
+                    <p className="text-white font-semibold">
+                      Ми продаємо курс Прихована сексуальність за 7$ - 14907 курсів.
+                    </p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="bg-gray-900/50 border-gray-700">
+              <CardContent className="p-6">
+                <div className="flex items-start gap-4">
+                  <div className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
+                    2
+                  </div>
+                  <div>
+                    <p className="text-white font-semibold">
+                      Клієнти мають 2 тижні, щоб переконатись у якості курсу, після чого пропонуємо 2 додаткові курси.
+                    </p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="bg-gray-900/50 border-gray-700">
+              <CardContent className="p-6">
+                <div className="flex items-start gap-4">
+                  <div className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
+                    3
+                  </div>
+                  <div>
+                    <p className="text-white font-semibold mb-3">
+                      На тих, хто купив перший курс ми продаємо 2 наступних. Короткий курс з жіночого егоїзму та Ключі від поганої дівчинки 1639 КУРСІВ по 6400 грн.
+                    </p>
+                    <p className="text-gray-300 text-sm">
+                      Лінійка продуктів послідовна і логічна, зі збільшенням навичок людини ми пропонуємо складніші курси.
+                    </p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="bg-gradient-to-r from-green-900/20 to-blue-900/20 border-green-600/30">
+              <CardContent className="p-6">
+                <div className="text-center">
+                  <p className="text-green-400 font-bold text-xl mb-3">
+                    Загалом на маленькому курсі Іри ми заробили 42$ тисячі чистого прибутку!
+                  </p>
+                  <p className="text-gray-300 text-sm">
+                    Окрім того, що продаж В ЛОБ дає можливість формування бази, заробіток в моменті він ще й формує аудиторію максимально органічно і нативно. Ти прокачуєш інстаграм безкоштовно!
+                  </p>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Pricing Explanation Section */}
+      <section className="py-12 bg-gray-900">
+        <div className="container mx-auto px-4">
+          <h2 className="text-xl md:text-2xl font-bold text-center mb-8">
+            ЧОМУ ЦЕЙ КУРС МАЄ ТАКУ НИЗЬКУ ЦІНУ?
+          </h2>
+          
+          <div className="max-w-3xl mx-auto text-center space-y-6">
+            <p className="text-gray-300">
+              Я сам запускаюся по цій стратегії, та ту інформація, яку я можу продавати за декілька тисяч гривень, 
+              я продаю всього за 570 грн, щоб для вас зробити цю покупку легкою, і щоб ви ознайомились з цією 
+              стратегією і могли запуститись самостійно.
+            </p>
+            
+            <p className="text-gray-300">
+              А ті, хто захоче зі мною піти далі і зробити це разом, можуть розглянути основну програму
+            </p>
+
+            <Card className="bg-blue-900/20 border-blue-600/30">
+              <CardContent className="p-6">
+                <h3 className="text-lg font-bold text-blue-400 mb-3">
+                  МОЯ ЗАДАЧА:
+                </h3>
+                <p className="text-gray-300">
+                  Допомогти вам досягти крутих результатів за допомогою цього вступного курсу. 
+                  І якщо вам все сподобається та захочеться заглибитися в тему, то я запропоную вам 
+                  повноцінний курс на 4 місяці, де я візьму за руку і доведу до результату.
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Proof Section */}
+      <section className="py-12 bg-black">
+        <div className="container mx-auto px-4">
+          <h2 className="text-xl md:text-2xl font-bold text-center mb-6">
+            ДОКАЗИ ЕФЕКТИВНОСТІ ЯКІ ЛЕГКО ПЕРЕВІРИТИ
+          </h2>
+          
+          <p className="text-center text-gray-300 mb-8 max-w-3xl mx-auto">
+            Не пропустіть свій шанс дізнатися про цю потужну модель і зробити революцію у своєму бізнесі онлайн-курсів. 
+            Реєструйтеся на 7-денний марафон "Як продавати курси в Лоб" вже сьогодні і відкрийте для себе потенціал моделі DirectSell!
+          </p>
+
+          {/* Additional Case Studies */}
+          <div className="relative max-w-md mx-auto mb-8">
+            <div className="flex justify-center mb-4">
+              <img 
+                src={mockData.caseStudies[currentCaseIndex]}
+                alt={`Proof ${currentCaseIndex + 1}`}
+                className="w-full max-w-sm h-64 object-cover rounded-lg"
+              />
+            </div>
+            
+            <div className="flex justify-center gap-2">
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => setCCurrentCaseIndex(prev => prev > 0 ? prev - 1 : mockData.caseStudies.length - 1)}
+                className="w-10 h-10 rounded-full bg-gray-800 border-gray-600 text-white hover:bg-gray-700"
+              >
+                ←
+              </Button>
+              <Button
+                variant="outline" 
+                size="sm"
+                onClick={() => setCCurrentCaseIndex(prev => (prev + 1) % mockData.caseStudies.length)}
+                className="w-10 h-10 rounded-full bg-gray-800 border-gray-600 text-white hover:bg-gray-700"
+              >
+                →
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Guarantee Section */}
+      <section className="py-12 bg-gray-900">
+        <div className="container mx-auto px-4">
+          <h2 className="text-xl md:text-2xl font-bold text-center mb-8">
+            ГАРАНТІЯ
+          </h2>
+          
+          <Card className="max-w-3xl mx-auto bg-gradient-to-r from-green-900/20 to-blue-900/20 border-green-600/30">
+            <CardContent className="p-8">
+              <div className="text-center">
+                <div className="mb-6">
+                  <img 
+                    src="/api/placeholder/100/100" 
+                    alt="Guarantee"
+                    className="w-20 h-20 mx-auto rounded-full bg-green-600/20 p-4"
+                  />
+                </div>
+                
+                <h3 className="text-lg font-bold text-green-400 mb-4">
+                  ЯКЩО ВИ ПРОЙДЕТЕ МІЙ МАРАФОН ТА У ВАС ЗАЛИШАТЬСЯ СУМНІВИ В ЙОГО КОРИСТІ ДЛЯ ВАС
+                </h3>
+                
+                <p className="text-gray-300">
+                  я поверну вам повну вартість навчання. Для цього просто напишіть в службу турботи 
+                  та вони зроблять повернення без зайвих питань.
+                </p>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <FAQSection />
+
+      {/* Final CTA Section */}
+      <FinalCTASection 
+        timeLeft={timeLeft}
+        onSubmit={handleRegistration}
+      />
     </div>
   );
 };
