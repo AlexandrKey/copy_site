@@ -31,17 +31,17 @@ export const mockData = {
   // Target audience
   targetAudience: [
     {
-      image: "/api/placeholder/300/200",
+      image: "https://images.unsplash.com/photo-1589395937658-0557e7d89fad?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwzfHxjb3Vyc2UlMjBsZWFybmluZ3xlbnwwfHx8fDE3NTYxMTE0NzB8MA&ixlib=rb-4.1.0&q=85",
       title: "Для експертів",
       description: "Не обов'язково будувати особистий бренд, не всі можуть бути харизматичними блогерами і створювати постійно новий контент. Можна вчинити інакше, створити курс і запустити його в ЛОБ за моєю технологією."
     },
     {
-      image: "/api/placeholder/300/200", 
+      image: "https://images.unsplash.com/photo-1537366898533-fe9bbb1798ca?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxjb3Vyc2UlMjBsZWFybmluZ3xlbnwwfHx8fDE3NTYxMTE0NzB8MA&ixlib=rb-4.1.0&q=85", 
       title: "Для блогерів",
       description: "Якщо ви втомились від постійних танців у сторіс, задовбалися шукати нову аудиторію та робити нестабільні запуски - мій курс це ідеальне рішення."
     },
     {
-      image: "/api/placeholder/300/200",
+      image: "https://images.pexels.com/photos/5054349/pexels-photo-5054349.jpeg",
       title: "Для тих, хто хоче заробляти", 
       description: "Запускай та продюсуй онлайн-курси інших експертів, заробляючи при цьому до 90% прибутку. Це схоже на товарний бізнес, де продукт ви створюєте один раз."
     }
