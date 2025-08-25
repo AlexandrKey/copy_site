@@ -87,31 +87,31 @@ export const mockData = {
   // Bonuses
   bonuses: [
     {
-      icon: "/api/placeholder/60/60",
+      icon: "https://images.unsplash.com/photo-1558655146-9f40138edfeb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMGljb25zfGVufDB8fHx8MTc1NjExMTQ2NXww&ixlib=rb-4.1.0&q=85",
       title: "Підбірка бюджетної техніки для запуску онлайн-курсу"
     },
     {
-      icon: "/api/placeholder/60/60", 
+      icon: "https://images.unsplash.com/photo-1506097425191-7ad538b29cef?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHw0fHxidXNpbmVzcyUyMGljb25zfGVufDB8fHx8MTc1NjExMTQ2NXww&ixlib=rb-4.1.0&q=85", 
       title: "Топ 3 формули прибуткового офферу"
     },
     {
-      icon: "/api/placeholder/60/60",
+      icon: "https://images.unsplash.com/photo-1705988142466-e468bc654eeb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHxidXNpbmVzcyUyMGljb25zfGVufDB8fHx8MTc1NjExMTQ2NXww&ixlib=rb-4.1.0&q=85",
       title: "Написання копірайтингу за допомогою АІ"
     },
     {
-      icon: "/api/placeholder/60/60",
+      icon: "https://images.unsplash.com/photo-1545065695-64b67d551e68?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMGljb25zfGVufDB8fHx8MTc1NjExMTQ2NXww&ixlib=rb-4.1.0&q=85",
       title: "Сервіс для покращення звуку за допомогою АІ"
     },
     {
-      icon: "/api/placeholder/60/60",
+      icon: "https://images.pexels.com/photos/5912280/pexels-photo-5912280.jpeg",
       title: "Шаблон запуску реклами"
     },
     {
-      icon: "/api/placeholder/60/60",
+      icon: "https://images.pexels.com/photos/5054349/pexels-photo-5054349.jpeg",
       title: "Приклад конфіденційності та оферти"
     },
     {
-      icon: "/api/placeholder/60/60",
+      icon: "https://images.unsplash.com/photo-1506097425191-7ad538b29cef?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHw0fHxidXNpbmVzcyUyMGljb25zfGVufDB8fHx8MTc1NjExMTQ2NXww&ixlib=rb-4.1.0&q=85",
       title: "Hey Gen (AI, яка допоможе створити рекламні креативи та навіть записати курс за вас)"
     }
   ],
@@ -119,22 +119,22 @@ export const mockData = {
   // Success stories
   successStories: [
     {
-      icon: "/api/placeholder/60/60",
+      icon: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxkYXNoYm9hcmR8ZW58MHx8fHwxNzU2MDE5ODI3fDA&ixlib=rb-4.1.0&q=85",
       achievement: "Продати відео з тренуваннями з йоги на суму понад $320'000",
       detail: "маючи лише 9 відеороликів"
     },
     {
-      icon: "/api/placeholder/60/60",
+      icon: "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxkYXNoYm9hcmR8ZW58MHx8fHwxNzU2MDE5ODI3fDA&ixlib=rb-4.1.0&q=85",
       achievement: "Заробити понад $100'000 на курсі першої медичної допомоги для дітей",
       detail: "за допомогою лише 12 відео"
     },
     {
-      icon: "/api/placeholder/60/60", 
+      icon: "https://images.unsplash.com/photo-1755541516450-644adb257ad0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MXwxfHNlYXJjaHwxfHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NTYxMTE1Mjh8MA&ixlib=rb-4.1.0&q=85", 
       achievement: "Заробити $42'000 за перший місяць",
       detail: "на курсі про сексуальність"
     },
     {
-      icon: "/api/placeholder/60/60",
+      icon: "https://images.unsplash.com/photo-1603145733146-ae562a55031e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwyfHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NTYxMTE1Mjh8MA&ixlib=rb-4.1.0&q=85",
       achievement: "Заробити понад $225'000",
       detail: "на курсах з йоги"
     }
