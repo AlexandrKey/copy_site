@@ -15,7 +15,7 @@ export const mockData = {
     ctaText: "приєднатись",
     bonusText: "Після реєстрації ви отримаєте БОНУС:",
     bonusDescription: "Схему, як я перетворив 9 відео на $152,000",
-    authorImage: "/api/placeholder/300/400"
+    authorImage: "https://images.unsplash.com/photo-1652471943570-f3590a4e52ed?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBidXNpbmVzc21hbiUyMGhlYWRzaG90fGVufDB8fHx8MTc1NjExMTQzNXww&ixlib=rb-4.1.0&q=85"
   },
 
   // About section
