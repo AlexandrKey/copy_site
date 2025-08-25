@@ -50,22 +50,22 @@ export const mockData = {
   // What you get section
   whatYouGet: [
     {
-      icon: "/api/placeholder/60/60",
+      icon: "https://images.unsplash.com/photo-1545065695-64b67d551e68?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMGljb25zfGVufDB8fHx8MTc1NjExMTQ2NXww&ixlib=rb-4.1.0&q=85",
       title: "Щоденні 15-20-хвилинні відео уроки",
       description: "наповнені практичною інформацією та дієвими порадами"
     },
     {
-      icon: "/api/placeholder/60/60", 
+      icon: "https://images.pexels.com/photos/5912280/pexels-photo-5912280.jpeg", 
       title: "Додаткові ресурси та матеріали",
       description: "які доповнюють ваше навчання"
     },
     {
-      icon: "/api/placeholder/60/60",
+      icon: "https://images.unsplash.com/photo-1705988142466-e468bc654eeb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHxidXNpbmVzcyUyMGljb25zfGVufDB8fHx8MTc1NjExMTQ2NXww&ixlib=rb-4.1.0&q=85",
       title: "Онлайн-сесію запитань та відповідей",
       description: "наприкінці марафону, щоб відповісти на всі ваші запитання"
     },
     {
-      icon: "/api/placeholder/60/60",
+      icon: "https://images.unsplash.com/photo-1558655146-9f40138edfeb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMGljb25zfGVufDB8fHx8MTc1NjExMTQ2NXww&ixlib=rb-4.1.0&q=85",
       title: "Довічний доступ до спільноти",
       description: "найбільшої україномовної закритої спільноти інфо-бізнесменів які запускають курси В ЛОБ (Більше 4000 учасників)"
     }
