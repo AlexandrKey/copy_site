@@ -1,151 +1,444 @@
-<!doctype html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#000000" />
-        <meta name="description" content="A product of emergent.sh" />
-        <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-        <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DirectSell - 7-ми денний марафон з продажу курсів В ЛОБ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="landing-page">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+                <!-- Header -->
+                <div class="header">
+                    <div class="course-badge">
+                        <div class="pulse-dot"></div>
+                        <span>7-ми денний марафон з продажу курсів</span>
+                    </div>
+                    
+                    <div class="header-info">
+                        <div class="start-date">
+                            <div class="date-text">Старт 26 серпня</div>
+                        </div>
+                        <div class="spots-left">
+                            <div class="spots-label">Залишилось</div>
+                            <div class="spots-number">всього 4 місця</div>
+                        </div>
+                    </div>
+                </div>
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-        <title>Emergent | Fullstack App</title>
-    </head>
-    <body>
-        <noscript>You need to enable JavaScript to run this app.</noscript>
-        <div id="root"></div>
-        <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
+                <!-- Main Content -->
+                <div class="hero-content">
+                    <h1 class="main-heading">
+                        Як створювати курси за ОДИН день та заробляти десятки тисяч доларів на холодній аудиторії
+                    </h1>
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
+                    <div class="strategy-badge">
+                        <p>За оновленою стратегією "В ЛОБ 2.0"</p>
+                    </div>
 
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
-        <a
-            id="emergent-badge"
-            target="_blank"
-            href="https://app.emergent.sh/?utm_source=emergent-badge"
-            style="
-                display: flex !important;
-                align-items: center !important;
-                position: fixed !important;
-                bottom: 20px;
-                right: 20px;
-                text-decoration: none;
-                padding: 6px 10px;
-                font-family: -apple-system, BlinkMacSystemFont,
-                    &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell,
-                    &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;,
-                    sans-serif !important;
-                font-size: 12px !important;
-                z-index: 9999 !important;
-                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
-                border-radius: 8px !important;
-                background-color: #ffffff !important;
-                border: 1px solid rgba(255, 255, 255, 0.25) !important;
-            "
-        >
-            <div
-                style="display: flex; flex-direction: row; align-items: center"
-            >
-                <img
-                    style="width: 20px; height: 20px; margin-right: 8px"
-                    src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4"
-                />
-                <p
-                    style="
-                        color: #000000;
-                        font-family: -apple-system, BlinkMacSystemFont,
-                            &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu,
-                            Cantarell, &quot;Open Sans&quot;,
-                            &quot;Helvetica Neue&quot;, sans-serif !important;
-                        font-size: 12px !important;
-                        align-items: center;
-                        margin-bottom: 0;
-                    "
-                >
-                    Made with Emergent
-                </p>
+                    <p class="hero-description">
+                        Без запусків, без консультацій, навіть якщо про вас ніхто не знає, і з першими вкладеннями всього 50$ в рекламу.
+                    </p>
+
+                    <p class="hero-subtitle">
+                        Навчання побудоване на реальных підтверджених кейсах
+                    </p>
+
+                    <!-- Author Image -->
+                    <div class="author-image-container">
+                        <img src="https://images.unsplash.com/photo-1652471943570-f3590a4e52ed?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBidXNpbmVzc21hbiUyMGhlYWRzaG90fGVufDB8fHx8MTc1NjExMTQzNXww&ixlib=rb-4.1.0&q=85" 
+                             alt="Ян Воскресенський" 
+                             class="author-image">
+                    </div>
+
+                    <!-- Pricing -->
+                    <div class="pricing-section">
+                        <div class="price-container">
+                            <span class="current-price">570 грн</span>
+                            <span class="old-price">7190 грн</span>
+                        </div>
+                        
+                        <button class="cta-button main-cta" onclick="handleRegistration()">
+                            приєднатись
+                            <span class="discount-badge">-89%</span>
+                        </button>
+                    </div>
+
+                    <!-- Bonus Section -->
+                    <div class="bonus-card">
+                        <div class="bonus-content">
+                            <div class="gift-icon">🎁</div>
+                            <div class="bonus-text">
+                                <p class="bonus-title">Після реєстрації ви отримаєте БОНУС:</p>
+                                <p class="bonus-description">Схему, як я перетворив 9 відео на $152,000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </a>
-        <script>
-            !(function (t, e) {
-                var o, n, p, r;
-                e.__SV ||
-                    ((window.posthog = e),
-                    (e._i = []),
-                    (e.init = function (i, s, a) {
-                        function g(t, e) {
-                            var o = e.split(".");
-                            2 == o.length && ((t = t[o[0]]), (e = o[1])),
-                                (t[e] = function () {
-                                    t.push(
-                                        [e].concat(
-                                            Array.prototype.slice.call(
-                                                arguments,
-                                                0,
-                                            ),
-                                        ),
-                                    );
-                                });
-                        }
-                        ((p = t.createElement("script")).type =
-                            "text/javascript"),
-                            (p.crossOrigin = "anonymous"),
-                            (p.async = !0),
-                            (p.src =
-                                s.api_host.replace(
-                                    ".i.posthog.com",
-                                    "-assets.i.posthog.com",
-                                ) + "/static/array.js"),
-                            (r =
-                                t.getElementsByTagName(
-                                    "script",
-                                )[0]).parentNode.insertBefore(p, r);
-                        var u = e;
-                        for (
-                            void 0 !== a ? (u = e[a] = []) : (a = "posthog"),
-                                u.people = u.people || [],
-                                u.toString = function (t) {
-                                    var e = "posthog";
-                                    return (
-                                        "posthog" !== a && (e += "." + a),
-                                        t || (e += " (stub)"),
-                                        e
-                                    );
-                                },
-                                u.people.toString = function () {
-                                    return u.toString(1) + ".people (stub)";
-                                },
-                                o =
-                                    "init me ws ys ps bs capture je Di ks register register_once register_for_session unregister unregister_for_session Ps getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey canRenderSurveyAsync identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty Es $s createPersonProfile Is opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing Ss debug xs getPageViewId captureTraceFeedback captureTraceMetric".split(
-                                        " ",
-                                    ),
-                                n = 0;
-                            n < o.length;
-                            n++
-                        )
-                            g(u, o[n]);
-                        e._i.push([i, s, a]);
-                    }),
-                    (e.__SV = 1));
-            })(document, window.posthog || []);
-            posthog.init("phc_yJW1VjHGGwmCbbrtczfqqNxgBDbhlhOWcdzcIJEOTFE", {
-                api_host: "https://us.i.posthog.com",
-                person_profiles: "identified_only", // or 'always' to create profiles for anonymous users as well
-            });
-        </script>
-    </body>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section">
+            <div class="container">
+                <h2 class="section-title">ХТО Я ТАКИЙ І ЩО ЦЕ ЗА МАРАФОН</h2>
+                
+                <div class="about-content">
+                    <p>Привіт, мене звати Ян Воскресенський, я автор методики продажу курсів "В ЛОБ", завдяки якій продав недорогих освітніх курсів <strong>на суму понад $2,5 млн.</strong></p>
+                    
+                    <p><strong>98% дешевих курсів, які зараз продаються через холодну рекламу напряму, це або мої учні, або мої продюсерські проекти.</strong> Я першим в Україні запустив цей тренд та запропонував одну з найкращих альтернатив витратним запускам та складним автоворонкам.</p>
+                    
+                    <p>Моя модель дозволяє продавати дешеві курси одразу з прибутком, на холодну аудиторію, і це підтверджують сотні успішних кейсів моїх учнів.</p>
+                    
+                    <p>У більшості з них приголомшливі результати, <strong>а 17 осіб стабільно заробляють понад $10,000 на місяць чистими.</strong></p>
+                    
+                    <p>Ось лише декілька кейсів моїх учнів: $27,000 чистого прибутку на місяць з курсу по історії України, $25,000 на місяць з курсу польської мови, та $40,000 на місяць з курсу по OnlyFans. І це на повному автоматі, на продуктах вартістю 7-9€, без урахування допродажів дорогих програм.</p>
+                </div>
+
+                <!-- Case Studies Carousel -->
+                <div class="carousel-container">
+                    <div class="carousel" id="caseStudiesCarousel">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxkYXNoYm9hcmR8ZW58MHx8fHwxNzU2MDE5ODI3fDA&ixlib=rb-4.1.0&q=85" alt="Case study 1" class="carousel-image active">
+                        <img src="https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxkYXNoYm9hcmR8ZW58MHx8fHwxNzU2MDE5ODI3fDA&ixlib=rb-4.1.0&q=85" alt="Case study 2" class="carousel-image">
+                        <img src="https://images.unsplash.com/photo-1603145733146-ae562a55031e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwyfHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NTYxMTE1Mjh8MA&ixlib=rb-4.1.0&q=85" alt="Case study 3" class="carousel-image">
+                        <img src="https://images.unsplash.com/photo-1755541516450-644adb257ad0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MXwxfHNlYXJjaHwxfHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NTYxMTE1Mjh8MA&ixlib=rb-4.1.0&q=85" alt="Case study 4" class="carousel-image">
+                    </div>
+                    
+                    <div class="carousel-controls">
+                        <button class="carousel-btn" onclick="previousSlide('caseStudiesCarousel')">←</button>
+                        <button class="carousel-btn" onclick="nextSlide('caseStudiesCarousel')">→</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Target Audience Section -->
+        <section class="target-audience-section">
+            <div class="container">
+                <h2 class="section-title">ДЛЯ КОГО Я СТВОРИВ ЦЕЙ КУРС</h2>
+                
+                <div class="audience-cards">
+                    <div class="audience-card">
+                        <img src="https://images.unsplash.com/photo-1589395937658-0557e7d89fad?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwzfHxjb3Vyc2UlMjBsZWFybmluZ3xlbnwwfHx8fDE3NTYxMTE0NzB8MA&ixlib=rb-4.1.0&q=85" alt="Для експертів" class="audience-image">
+                        <h3>Для експертів</h3>
+                        <p>Не обов'язково будувати особистий бренд, не всі можуть бути харизматичними блогерами і створювати постійно новий контент. Можна вчинити інакше, створити курс і запустити його в ЛОБ за моєю технологією.</p>
+                        <button class="cta-button" onclick="handleRegistration()">
+                            Приєднатись
+                            <span class="discount-badge">-89%</span>
+                        </button>
+                    </div>
+
+                    <div class="audience-card">
+                        <img src="https://images.unsplash.com/photo-1537366898533-fe9bbb1798ca?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxjb3Vyc2UlMjBsZWFybmluZ3xlbnwwfHx8fDE3NTYxMTE0NzB8MA&ixlib=rb-4.1.0&q=85" alt="Для блогерів" class="audience-image">
+                        <h3>Для блогерів</h3>
+                        <p>Якщо ви втомились від постійних танців у сторіс, задовбалися шукати нову аудиторію та робити нестабільні запуски - мій курс це ідеальне рішення.</p>
+                        <button class="cta-button" onclick="handleRegistration()">
+                            Приєднатись
+                            <span class="discount-badge">-89%</span>
+                        </button>
+                    </div>
+
+                    <div class="audience-card">
+                        <img src="https://images.pexels.com/photos/5054349/pexels-photo-5054349.jpeg" alt="Для тих, хто хоче заробляти" class="audience-image">
+                        <h3>Для тих, хто хоче заробляти</h3>
+                        <p>Запускай та продюсуй онлайн-курси інших експертів, заробляючи при цьому до 90% прибутку. Це схоже на товарний бізнес, де продукт ви створюєте один раз.</p>
+                        <button class="cta-button" onclick="handleRegistration()">
+                            Приєднатись
+                            <span class="discount-badge">-89%</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secret Method Section -->
+        <section class="secret-method-section">
+            <div class="container">
+                <h2 class="section-title">СЕКРЕТНИЙ МЕТОД ЗАРОБІТКУ ВІД $5000 З ОДНОГО ДЕШЕВОГО КУРСУ</h2>
+                
+                <p class="section-description">На цьому марафоні я відкрию вам метод, як заробляти ВІД $5000 на місяць, перетворивши ваш простий курс у джерело стабільного доходу. І це буде корисно навіть тим у кого ще немає власного курсу, оскільки я розкажу, як його створити.</p>
+
+                <div class="spoilers">
+                    <div class="spoiler-card">
+                        <div class="spoiler-badge">СПОЙЛЕР 1</div>
+                        <p>Ви можете дублювати усю систему на нові продукти різної тематики і продавати їх паралельно.</p>
+                    </div>
+
+                    <div class="spoiler-card">
+                        <div class="spoiler-badge">СПОЙЛЕР 2</div>
+                        <p>Ви можете допродавати наступні продукти по лінійці продуктів автоматично.</p>
+                    </div>
+
+                    <div class="spoiler-card">
+                        <div class="spoiler-badge">СПОЙЛЕР 3</div>
+                        <p>Ви можете знаходити експертів та просувати їх продукти і забирати собі 70-90% від прибутку.</p>
+                    </div>
+                </div>
+
+                <div class="cta-center">
+                    <button class="cta-button" onclick="handleRegistration()">
+                        Приєднатись
+                        <span class="discount-badge">-89%</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- What You Get Section -->
+        <section class="what-you-get-section">
+            <div class="container">
+                <h2 class="section-title">ОСЬ ЩО ВИ ОТРИМАЄТЕ ПІД ЧАС МОГО 7-ДЕННОГО МАРАФОНУ:</h2>
+                
+                <div class="features-list">
+                    <div class="feature-card">
+                        <img src="https://images.unsplash.com/photo-1545065695-64b67d551e68?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMGljb25zfGVufDB8fHx8MTc1NjExMTQ2NXww&ixlib=rb-4.1.0&q=85" alt="Video lessons" class="feature-icon">
+                        <div class="feature-content">
+                            <h3>Щоденні 15-20-хвилинні відео уроки</h3>
+                            <p>наповнені практичною інформацією та дієвими порадами</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <img src="https://images.pexels.com/photos/5912280/pexels-photo-5912280.jpeg" alt="Resources" class="feature-icon">
+                        <div class="feature-content">
+                            <h3>Додаткові ресурси та матеріали</h3>
+                            <p>які доповнюють ваше навчання</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <img src="https://images.unsplash.com/photo-1705988142466-e468bc654eeb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHxidXNpbmVzcyUyMGljb25zfGVufDB8fHx8MTc1NjExMTQ2NXww&ixlib=rb-4.1.0&q=85" alt="Q&A session" class="feature-icon">
+                        <div class="feature-content">
+                            <h3>Онлайн-сесію запитань та відповідей</h3>
+                            <p>наприкінці марафону, щоб відповісти на всі ваші запитання</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMGljb25zfGVufDB8fHx8MTc1NjExMTQ2NXww&ixlib=rb-4.1.0&q=85" alt="Community" class="feature-icon">
+                        <div class="feature-content">
+                            <h3>Довічний доступ до спільноти</h3>
+                            <p>найбільшої україномовної закритої спільноти інфо-бізнесменів які запускають курси В ЛОБ (Більше 4000 учасників)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Program Section -->
+        <section class="program-section">
+            <div class="container">
+                <h2 class="section-title">ПРОГРАМА МАРАФОНУ</h2>
+                
+                <div class="program-list">
+                    <div class="program-item">
+                        <div class="program-number">1</div>
+                        <p>Повний план запуску будь-якого освітнього курсу В ЛОБ з реклами</p>
+                    </div>
+
+                    <div class="program-item">
+                        <div class="program-number">2</div>
+                        <p>Як обрати нішу та записати курс</p>
+                    </div>
+
+                    <div class="program-item">
+                        <div class="program-number">3</div>
+                        <p>Як стартувати без продукту (без курсу)</p>
+                    </div>
+
+                    <div class="program-item">
+                        <div class="program-number">4</div>
+                        <p>Все про лендінг для курсів В ЛОБ</p>
+                    </div>
+
+                    <div class="program-item">
+                        <div class="program-number">5</div>
+                        <p>Рекламні креативи та запуск реклами</p>
+                    </div>
+
+                    <div class="program-item">
+                        <div class="program-number">6</div>
+                        <p>Пошук оптимальної ціни та схеми масштабування прибутку</p>
+                    </div>
+
+                    <div class="program-item">
+                        <div class="program-number">7</div>
+                        <p>Помилки, яких не варто допускати при запуску курсу В ЛОБ</p>
+                    </div>
+
+                    <div class="program-item">
+                        <div class="program-number">8</div>
+                        <p>AI як спосіб пришвидшити створення курсу та отримання прибутку</p>
+                    </div>
+
+                    <div class="program-item">
+                        <div class="program-number">9</div>
+                        <p>Онлайн-сесія зі мною, де я буду відповідати на ваші запитання</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title">Запитання/Відповіді</h2>
+                
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(0)">
+                            <span class="faq-number">01</span>
+                            <span>Чи зможу я заробити на продажу курсів, якщо про мене ніхто не знає?</span>
+                            <span class="faq-arrow">▼</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Так, ви зможете. Методика "В ЛОБ 2.0" розроблена спеціально для продажу курсів на холодну аудиторію, без необхідності будувати особистий бренд або мати велику кількість підписників.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(1)">
+                            <span class="faq-number">02</span>
+                            <span>Чи потрібен мені Instagram для успішного запуску курсів?</span>
+                            <span class="faq-arrow">▼</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Ні, вам не обов'язково мати Instagram чи інші соціальні мережі для успішного запуску курсів. Методика "В ЛОБ 2.0" дозволяє продавати курси на холодну аудиторію напряму з реклами.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(2)">
+                            <span class="faq-number">03</span>
+                            <span>У мене немає досвіду створення та продажу курсів. Чи підходить для початківців?</span>
+                            <span class="faq-arrow">▼</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Безумовно! Метод DirectSell розроблений таким чином, щоб бути простим для розуміння і реалізації, що робить його ідеальним для початківців. Ми допоможемо вам на кожному етапі процесу.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(3)">
+                            <span class="faq-number">04</span>
+                            <span>Чи можу я застосувати цю методику для існуючого курсу?</span>
+                            <span class="faq-arrow">▼</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Так, ви можете застосувати методику "В ЛОБ 2.0" як для нових, так і для існуючих курсів. Вона допоможе вам збільшити прибуток та залучити нову аудиторію.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(4)">
+                            <span class="faq-number">05</span>
+                            <span>Чи зможу я продюсувати курси інших експертів?</span>
+                            <span class="faq-arrow">▼</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Так, ви зможете застосувати методику для продюсування курсів інших експертів і заробляти на цьому до 90% прибутку.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(5)">
+                            <span class="faq-number">06</span>
+                            <span>Чи можу я запуститися самостійно чи для цього потрібна команда по схемі В ЛОБ 2.0?</span>
+                            <span class="faq-arrow">▼</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Так, ви можете це зробити самостійно. Проте, якщо у вас обмаль часу ви можете звернутися до підрядників.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(6)">
+                            <span class="faq-number">07</span>
+                            <span>Який бюджет потрібен, щоб це запусти схему В ЛОБ 2.0?</span>
+                            <span class="faq-arrow">▼</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Якщо ви все зробите самостійно (а це цілком реально) достатньо всього 50 доларів.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="final-cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="section-title">ПРИЄДНУЙТЕСЬ ДО МАРАФОНУ ВЖЕ ЗАРАЗ</h2>
+                    <p class="cta-subtitle">ЗА СПЕЦІАЛЬНОЮ, ОБМЕЖЕНОЮ У ЧАСІ ПРОПОЗИЦІЄЮ</p>
+                    
+                    <div class="price-container">
+                        <span class="current-price">570 грн</span>
+                        <span class="old-price">7190 грн</span>
+                    </div>
+
+                    <p class="start-date">СТАРТ 26 серпня</p>
+
+                    <!-- Countdown Timer -->
+                    <div class="countdown-section">
+                        <p class="countdown-label">ДО ЗАКІНЧЕННЯ АКЦІЇ ЗАЛИШИЛОСЬ:</p>
+                        
+                        <div class="countdown-timer">
+                            <div class="time-unit">
+                                <div class="time-value" id="hours">02</div>
+                                <div class="time-label">годин</div>
+                            </div>
+                            <div class="time-unit">
+                                <div class="time-value" id="minutes">59</div>
+                                <div class="time-label">хвилин</div>
+                            </div>
+                            <div class="time-unit">
+                                <div class="time-value" id="seconds">58</div>
+                                <div class="time-label">секунд</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Registration Form -->
+                <div class="registration-form-container">
+                    <form class="registration-form" onsubmit="handleFormSubmit(event)">
+                        <h3>Заповніть форму та отримайте 7-ми денний марафон</h3>
+                        <p class="form-subtitle">
+                            ДАТА СТАРТУ курсу 26 серпня<br>
+                            570 грн замість <span class="strikethrough">7190 грн</span>
+                        </p>
+                        
+                        <input type="text" placeholder="Ваше ім'я" required class="form-input">
+                        <input type="email" placeholder="Email" required class="form-input">
+                        <input type="tel" placeholder="Телефон" required class="form-input">
+                        
+                        <button type="submit" class="cta-button form-submit">
+                            Отримати доступ
+                            <span class="discount-badge">-89%</span>
+                        </button>
+                        
+                        <p class="form-note">P.S. Ви нічим не ризикуєте! Гарантія повернення коштів - 14 днів, якщо курс вам не підійде</p>
+                        
+                        <div class="privacy-note">
+                            <span class="lock-icon">🔒</span>
+                            <p>Всі дані конфіденційні і потрібні тільки для зв'язку з менеджером</p>
+                        </div>
+                        
+                        <p class="terms">
+                            Натискаючи "Отримати доступ" ви погоджуєтесь з 
+                            <a href="#" class="terms-link">політикою оферти</a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
 </html>
