@@ -7,6 +7,16 @@ import { Input } from './ui/input';
 import { Separator } from './ui/separator';
 import { Gift, Check, X, Clock, Users, Video, BookOpen, Trophy } from 'lucide-react';
 import { mockData } from '../mockData';
+import {
+  WhatYouGetSection,
+  ProgramSection,
+  BonusesSection,
+  ComparisonSection,
+  SuccessStoriesSection,
+  TestimonialsSection,
+  FAQSection,
+  FinalCTASection
+} from './DirectSellSections';
 
 const DirectSellLanding = () => {
   const [timeLeft, setTimeLeft] = useState({
